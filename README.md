@@ -1,26 +1,78 @@
-# Hi, I'm Sarah Maria Aziz
+<img src="./images/header.svg" width="100%" alt="">
 
-I'm a game developer and designer from Lebanon. I build 2D, 3D and VR games that are fun to play and have something to say.
+<p align="center"><img src="./images/typing.svg" width="700" alt="Hi, I'm Sarah. I make 2D, 3D and VR games."></p>
 
-I'm a final-year Digital Media student at USEK, specializing in game production and graduating in June 2027. I'm looking for junior game roles and remote internships.
+<h3 align="center">Game Developer 🎮 | Game Designer ✏️</h3>
 
-**[Portfolio](https://sarahmariaaziz.vercel.app/)** · **[Play my games](https://sarahhm19.itch.io/)** · **[LinkedIn](https://www.linkedin.com/in/sarah-maria-aziz-601637387)** · **[Email](mailto:azizsarahmaria@gmail.com)**
+<img src="./images/line.svg" width="100%" height="4" alt="">
 
-## Games
+<img src="./images/pianist.webp" width="52%" align="right" alt="My Blender scene: a girl plays the piano on a floating island while light travels to the little houses around her">
 
-| Game | What it is | My role |
-| --- | --- | --- |
-| **[Echobound: The Living Memory](https://sarahhm19.itch.io/echobound)** (in development) | A 2D puzzle game where a replay of your own movement solves the room, built to raise Alzheimer's awareness | Solo: game design, level design, C# systems, narrative |
-| **Harmonic Havoc VR** | A Meta Quest arcade game: slingshot vinyl records at speaker towers before the clock runs out | Solo: game design, slingshot interaction, scoring and leaderboard |
-| **[Building C](https://picklastic.itch.io/building-c)** | An elevator-repair comedy game. 1st place, USEK × BAN Game Jam 2026 (30 hours) | Development in Unity, team of 6 |
-| **[Out of Balance](https://picklastic.itch.io/out-of-balance)** | A puzzle adventure where switching between day and night reveals the way forward | 2D art, level design, narrative and puzzles, team of 3 |
-| **Spliit** | A 2D platformer where you switch between two emotions, Joy and Anger | Main game developer, team of 3 |
+- 🎓 Final-year **Digital Media** student at USEK, Lebanon
 
-## Tools
+- 🏆 **1st place**, USEK × BAN Game Jam 2026
 
-- **Engine and code:** Unity, C#, GitHub
-- **XR:** Meta XR SDK, AR Foundation
-- **3D and art:** Blender, Procreate, Krita
-- **Design:** Figma, Photoshop, Illustrator, Canva
+- 🔮 Working on **Echobound**, a puzzle game where your past self helps you
 
-I speak English, French and Arabic.
+- 💼 Looking for a **junior game role** or a **remote internship**
+
+- 💬 I speak English, French and Arabic
+
+<br clear="both">
+
+<img src="./images/line.svg" width="100%" height="4" alt="">
+
+<h3 align="center"><img src="./images/star.svg" width="30" align="left" alt=""><img src="./images/star.svg" width="30" align="right" alt="">【 C&nbsp;O&nbsp;N&nbsp;N&nbsp;E&nbsp;C&nbsp;T 】</h3>
+
+<img src="./images/line.svg" width="100%" height="4" alt="">
+
+<p align="center"><b>Want to see the games? They live in my portfolio 👇</b></p>
+
+<p align="center">
+<a href="https://sarahmariaaziz.vercel.app/"><img src="./images/badge-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://sarahhm19.itch.io/"><img src="./images/badge-itch.svg" height="40" alt="itch.io"></a>
+<a href="https://www.linkedin.com/in/sarah-maria-aziz-601637387"><img src="./images/badge-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="mailto:azizsarahmaria@gmail.com"><img src="./images/badge-email.svg" height="40" alt="Email"></a>
+</p>
+
+<img src="./images/line.svg" width="100%" height="4" alt="">
+
+<h3 align="center"><img src="./images/star.svg" width="30" align="left" alt=""><img src="./images/star.svg" width="30" align="right" alt="">【 S&nbsp;K&nbsp;I&nbsp;L&nbsp;L&nbsp;S 】</h3>
+
+<img src="./images/line.svg" width="100%" height="4" alt="">
+
+<p align="center">
+<img src="./images/tool-unity.png" width="60" height="60" alt="Unity" title="Unity">
+<img src="./images/tool-csharp.png" width="60" height="60" alt="C#" title="C#">
+<img src="./images/tool-github.png" width="60" height="60" alt="GitHub" title="GitHub">
+<img src="./images/tool-meta.png" width="60" height="60" alt="Meta XR SDK" title="Meta XR SDK">
+<img src="./images/tool-blender.png" width="60" height="60" alt="Blender" title="Blender">
+<img src="./images/tool-procreate.png" width="60" height="60" alt="Procreate" title="Procreate">
+<img src="./images/tool-krita.png" width="60" height="60" alt="Krita" title="Krita">
+<img src="./images/tool-figma.png" width="60" height="60" alt="Figma" title="Figma">
+<img src="./images/tool-photoshop.png" width="60" height="60" alt="Photoshop" title="Photoshop">
+<img src="./images/tool-illustrator.png" width="60" height="60" alt="Illustrator" title="Illustrator">
+<img src="./images/tool-canva.png" width="60" height="60" alt="Canva" title="Canva">
+</p>
+
+<img src="./images/line.svg" width="100%" height="4" alt="">
+
+<h3 align="center"><img src="./images/star.svg" width="30" align="left" alt=""><img src="./images/star.svg" width="30" align="right" alt="">【 M&nbsp;Y&nbsp;&nbsp;&nbsp;Y&nbsp;E&nbsp;A&nbsp;R 】</h3>
+
+<img src="./images/line.svg" width="100%" height="4" alt="">
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/graph-dark.svg">
+  <img src="./images/graph-light.svg" width="100%" alt="3D chart of my GitHub year: 299 contributions">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/snake-dark.svg">
+  <img src="./images/snake-light.svg" width="100%" alt="A snake eating my GitHub contributions from the last year">
+</picture>
+</p>
+
+<img src="./images/footer.svg" width="100%" alt="">
